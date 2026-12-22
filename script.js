@@ -1,6 +1,6 @@
 // ===== PENGATURAN (ganti sesuai usahamu) =====
 const CONFIG = {
-  whatsapp: "6285716899601",     // nomor WA admin, awali 62 (tanpa +)
+  whatsapp: "1234567",           // CONTOH, ganti nomor WA bot, awali 62 (tanpa +)
   telepon: "+6285716899601",
   pusatPeta: [-6.2, 106.8166],   // Jakarta
   urlRute: "https://router.project-osrm.org/route/v1/driving",
